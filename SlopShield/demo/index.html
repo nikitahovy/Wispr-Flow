@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>SlopShield demo</title>
+  <style>
+    body { font: 15px -apple-system, system-ui, sans-serif; max-width: 760px; margin: 30px auto; padding: 0 16px; }
+    figure { margin: 0 0 32px; }
+    img { width: 512px; max-width: 100%; height: auto; border-radius: 8px; display: block; }
+    figcaption { color: #666; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>🤖 SlopShield demo</h1>
+  <p>With the extension loaded and your Groq key set, the AI image below should blur with a
+     “view anyway?” badge; the real photo should stay clear. (First scan takes a moment.)</p>
+
+  <figure>
+    <img src="ai_face.jpg" alt="sample 1" />
+    <figcaption>Sample A — AI-generated face (StyleGAN). Expect: blurred.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="real_photo.jpg" alt="sample 2" />
+    <figcaption>Sample B — real photograph. Expect: clear.</figcaption>
+  </figure>
+</body>
+</html>

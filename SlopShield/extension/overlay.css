@@ -1,0 +1,25 @@
+.slopshield-wrap { position: relative; display: inline-block; }
+
+.slopshield-blur {
+  filter: blur(22px) saturate(0.6);
+  transition: filter 0.15s ease;
+}
+
+.slopshield-badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 99999;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font: 600 13px -apple-system, system-ui, sans-serif;
+  color: #fff;
+  background: rgba(20, 20, 20, 0.85);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  white-space: nowrap;
+}
+
+.slopshield-badge:hover { background: rgba(40, 40, 40, 0.95); }
